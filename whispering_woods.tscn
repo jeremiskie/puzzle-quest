@@ -1,0 +1,92 @@
+[gd_scene format=3 uid="uid://cme1s3y58dn0s"]
+
+[ext_resource type="Script" uid="uid://cbc2u01phygtk" path="res://whispering_woods.gd" id="1_r5dx1"]
+[ext_resource type="AudioStream" uid="uid://cdxcrpy70xgut" path="res://14. Traveling the Sky.mp3" id="2_e3bsx"]
+
+[node name="Main" type="Control" unique_id=1095741902]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_r5dx1")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=713967216]
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer" unique_id=477380025]
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 0.98200005
+offset_left = -6.0
+offset_top = -11.0
+offset_right = 5.0
+offset_bottom = 9.199951
+
+[node name="WorldTitle" type="Label" parent="CanvasLayer" unique_id=496129065]
+offset_left = 133.0
+offset_top = 15.0
+offset_right = 582.0
+offset_bottom = 84.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 50
+text = "Whispering Woods"
+
+[node name="ScrambledSpell" type="Label" parent="CanvasLayer" unique_id=1602249203]
+offset_left = 89.0
+offset_top = 220.0
+offset_right = 608.0
+offset_bottom = 248.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 28
+text = "R I F E"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="WorldDescription" type="Label" parent="CanvasLayer" unique_id=126645088]
+offset_left = 106.0
+offset_top = 110.0
+offset_right = 625.0
+offset_bottom = 136.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 18
+text = "SPELL CORRECTLY ACCORDING TO  WORDS"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer" unique_id=1654066381]
+offset_left = 221.0
+offset_top = 311.0
+offset_right = 488.0
+offset_bottom = 368.0
+
+[node name="Label" type="Label" parent="CanvasLayer/HBoxContainer" unique_id=550420263]
+layout_mode = 2
+
+[node name="Label2" type="Label" parent="CanvasLayer/HBoxContainer" unique_id=1180749832]
+layout_mode = 2
+
+[node name="Label3" type="Label" parent="CanvasLayer/HBoxContainer" unique_id=1069423859]
+layout_mode = 2
+
+[node name="Label4" type="Label" parent="CanvasLayer/HBoxContainer" unique_id=1044048121]
+layout_mode = 2
+
+[node name="LineEdit" type="LineEdit" parent="CanvasLayer" unique_id=1583874226]
+offset_left = 222.0
+offset_top = 393.0
+offset_right = 494.0
+offset_bottom = 454.0
+
+[node name="Status" type="Label" parent="CanvasLayer" unique_id=1071982836]
+offset_left = 7.0
+offset_top = 171.0
+offset_right = 101.0
+offset_bottom = 197.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 16
+text = "STATUS"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="EnterSound" type="AudioStreamPlayer2D" parent="CanvasLayer" unique_id=2063998959]
+stream = ExtResource("2_e3bsx")
+autoplay = true
+
+[connection signal="text_changed" from="CanvasLayer/LineEdit" to="." method="_on_line_edit_text_changed"]
